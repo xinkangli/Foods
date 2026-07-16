@@ -1,0 +1,91 @@
+Loading raw data...
+Known: 3245, Dark: 31490
+G1 valid: 3461, classes: ['animal', 'complex', 'fungi', 'plant']
+
+=== PART A: Ablation ===
+  H_known-500_RF: F1=0.6977±0.0313 ACC=0.8833 AUC=0.9629
+  I_dark-500_RF: F1=0.6862±0.0448 ACC=0.8905 AUC=0.9731
+  J_known-all_RF: F1=0.6743±0.0556 ACC=0.8853 AUC=0.9644
+  K_dark-equal_RF: F1=0.7294±0.0289 ACC=0.8934 AUC=0.9757
+  L_dark-4500_RF: F1=0.6960±0.0510 ACC=0.8908 AUC=0.9742
+  M_known-500_MLP: F1=0.7775±0.0285 ACC=0.8801 AUC=0.9447
+  N_dark-500_MLP: F1=0.8065±0.0344 ACC=0.8925 AUC=0.9622
+  O_known-all_MLP: F1=0.8004±0.0252 ACC=0.8763 AUC=0.9513
+  P_dark-equal_MLP: F1=0.8263±0.0334 ACC=0.8919 AUC=0.9596
+  Q_dark-4500_MLP: F1=0.8013±0.0354 ACC=0.8917 AUC=0.9641
+  [Saved Part A]
+
+=== PART B: Nutrition Regression ===
+Nutrition-valid samples: 3144
+  RF_known-500 energy_kcal: R2=0.5538±0.0360 RMSE=123.14
+  RF_known-500 protein_g: R2=0.5186±0.0690 RMSE=5.05
+  RF_known-500 fat_g: R2=0.4499±0.0503 RMSE=10.69
+  RF_known-500 carb_g: R2=0.4795±0.0342 RMSE=19.75
+  RF_dark-500 energy_kcal: R2=0.5457±0.0131 RMSE=124.28
+  RF_dark-500 protein_g: R2=0.5176±0.0648 RMSE=5.05
+  RF_dark-500 fat_g: R2=0.3950±0.0513 RMSE=11.22
+  RF_dark-500 carb_g: R2=0.4735±0.0278 RMSE=19.86
+  RF_dark-4500 energy_kcal: R2=0.5710±0.0162 RMSE=120.77
+  RF_dark-4500 protein_g: R2=0.5447±0.0636 RMSE=4.91
+  RF_dark-4500 fat_g: R2=0.4559±0.0550 RMSE=10.63
+  RF_dark-4500 carb_g: R2=0.4883±0.0283 RMSE=19.59
+  RF_top5000 energy_kcal: R2=0.5884±0.0195 RMSE=118.29
+  RF_top5000 protein_g: R2=0.5503±0.0724 RMSE=4.87
+  RF_top5000 fat_g: R2=0.4784±0.0537 RMSE=10.41
+  RF_top5000 carb_g: R2=0.5136±0.0238 RMSE=19.10
+  XGB_known-500 energy_kcal: R2=0.5627±0.0323 RMSE=121.91
+  XGB_known-500 protein_g: R2=0.5470±0.0744 RMSE=4.89
+  XGB_known-500 fat_g: R2=0.4645±0.0447 RMSE=10.55
+  XGB_known-500 carb_g: R2=0.4928±0.0319 RMSE=19.50
+  XGB_dark-500 energy_kcal: R2=0.5380±0.0187 RMSE=125.33
+  XGB_dark-500 protein_g: R2=0.5340±0.0580 RMSE=4.96
+  XGB_dark-500 fat_g: R2=0.3999±0.0421 RMSE=11.17
+  XGB_dark-500 carb_g: R2=0.4794±0.0308 RMSE=19.75
+  XGB_dark-4500 energy_kcal: R2=0.5763±0.0164 RMSE=120.01
+  XGB_dark-4500 protein_g: R2=0.5561±0.0583 RMSE=4.84
+  XGB_dark-4500 fat_g: R2=0.4897±0.0426 RMSE=10.30
+  XGB_dark-4500 carb_g: R2=0.4961±0.0289 RMSE=19.44
+  XGB_top5000 energy_kcal: R2=0.5982±0.0208 RMSE=116.88
+  XGB_top5000 protein_g: R2=0.5692±0.0655 RMSE=4.77
+  XGB_top5000 fat_g: R2=0.5063±0.0379 RMSE=10.13
+  XGB_top5000 carb_g: R2=0.5299±0.0233 RMSE=18.77
+  MLP_known-500 energy_kcal: R2=0.5220±0.0316 RMSE=127.45
+  MLP_known-500 protein_g: R2=0.5262±0.0674 RMSE=5.00
+  MLP_known-500 fat_g: R2=0.4642±0.0282 RMSE=10.55
+  MLP_known-500 carb_g: R2=0.4302±0.0314 RMSE=20.66
+  MLP_dark-500 energy_kcal: R2=0.5143±0.0129 RMSE=128.49
+  MLP_dark-500 protein_g: R2=0.5016±0.0672 RMSE=5.13
+  MLP_dark-500 fat_g: R2=0.4003±0.0620 RMSE=11.16
+  MLP_dark-500 carb_g: R2=0.4518±0.0339 RMSE=20.25
+  MLP_dark-4500 energy_kcal: R2=0.5858±0.0239 RMSE=118.66
+  MLP_dark-4500 protein_g: R2=0.5595±0.0689 RMSE=4.83
+  MLP_dark-4500 fat_g: R2=0.5071±0.0467 RMSE=10.12
+  MLP_dark-4500 carb_g: R2=0.5219±0.0401 RMSE=18.91
+  MLP_top5000 energy_kcal: R2=0.6176±0.0260 RMSE=113.99
+  MLP_top5000 protein_g: R2=0.5686±0.0752 RMSE=4.78
+  MLP_top5000 fat_g: R2=0.5379±0.0429 RMSE=9.80
+  MLP_top5000 carb_g: R2=0.5525±0.0329 RMSE=18.31
+  [Saved Part B]
+
+=== PART C: LOSO ===
+  Global FoodOmics_ONR_food: train=3288, test=197, classes=['animal', 'complex', 'plant']
+    ACC=0.7563 F1=0.7326 SE=0.7894 SP=0.8663 AUC=0.9017
+  Global FoodOmics: train=1114, test=2317, classes=['animal', 'complex', 'plant']
+    ACC=0.8248 F1=0.7209 SE=0.7149 SP=0.8898 AUC=0.8984
+  not entered: train=3303, test=128, classes=['animal', 'complex', 'plant']
+    ACC=0.7812 F1=0.6366 SE=0.6952 SP=0.8848 AUC=0.9234
+  Cider Fermentation: train=2000, test=122, classes=['plant']
+  skip (only 1 class: {'plant'})
+  Global FoodOmics_course: train=2268, test=684, classes=['animal', 'plant']
+    ACC=0.9942 F1=0.9936 SE=0.9918 SP=0.9918 AUC=0.9998
+  [Saved Part C]
+
+=== PART D: SHAP ===
+  Computing SHAP values (TreeExplainer)...
+  Known contribution: 33.1%  Dark contribution: 66.9%
+  Top-20 dark count: 12/20
+  Top-1 feature: {'rank': 1, 'feat_col': 125, 'kind': 'dark', 'parent_mass': '522.283', 'library_id': 'N/A', 'mean_abs_shap': 0.23797422647476196}
+
+=== Saving to Excel ===
+Saved: /DATA/lxk/lxkzero/claude/food/new/code/02_modeling/model/results_all.xlsx
+Sheets: ['All Results', 'Group1_broad', 'Group2_mid', 'Group3_fine', 'Fermented_binary', 'External Validation', 'Summary', 'Ablation_equal', 'Nutrition_Regression', 'LOSO_XGBoost', 'SHAP_top100', 'SHAP_summary']

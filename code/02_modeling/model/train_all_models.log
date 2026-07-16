@@ -1,0 +1,91 @@
+Device: cpu
+Loading data...
+
+============================================================
+Task: Group1_broad
+  n=3515, classes=['animal', 'complex', 'fungi', 'plant']
+  RF                   ACC=0.9004 F1=0.7011 AUC=0.9802 SE=0.6574 SP=0.9509
+  XGBoost              ACC=0.9218 F1=0.8881 AUC=0.9817 SE=0.8664 SP=0.9667
+  SVM                  ACC=0.8933 F1=0.7644 AUC=0.9787 SE=0.7286 SP=0.9563
+  LogisticRegression   ACC=0.9004 F1=0.8409 AUC=0.9561 SE=0.8066 SP=0.9568
+  MLP                  ACC=0.8905 F1=0.8129 AUC=0.9617 SE=0.7980 SP=0.9538
+  ANN                  ACC=0.9047 F1=0.8436 AUC=0.9645 SE=0.8093 SP=0.9593
+  Transformer          ACC=0.8890 F1=0.8147 AUC=0.9650 SE=0.8028 SP=0.9545
+  FoodDarkNet          ACC=0.8905 F1=0.8310 AUC=0.9463 SE=0.8007 SP=0.9547
+
+============================================================
+Task: Group2_mid
+  n=3494, classes=['animal', 'complex', 'fruit', 'fungi', 'vegetable/herb']
+  RF                   ACC=0.8269 F1=0.7802 AUC=0.9690 SE=0.7588 SP=0.9519
+  XGBoost              ACC=0.8355 F1=0.8338 AUC=0.9690 SE=0.8409 SP=0.9565
+  SVM                  ACC=0.8383 F1=0.7684 AUC=0.9695 SE=0.7474 SP=0.9583
+  LogisticRegression   ACC=0.8412 F1=0.8357 AUC=0.9652 SE=0.8372 SP=0.9573
+  MLP                  ACC=0.8412 F1=0.8531 AUC=0.9659 SE=0.8720 SP=0.9578
+  ANN                  ACC=0.8412 F1=0.8358 AUC=0.9663 SE=0.8389 SP=0.9577
+  Transformer          ACC=0.8226 F1=0.8277 AUC=0.9583 SE=0.8574 SP=0.9525
+  FoodDarkNet          ACC=0.8312 F1=0.8276 AUC=0.9609 SE=0.8324 SP=0.9549
+
+============================================================
+Task: Group3_fine
+  n=3462, classes=['complex', 'dairy', 'egg', 'fleshy fruit', 'fungi', 'grain/grass', 'legume', 'meat', 'poultry', 'seafood', 'vegetable/herb']
+  RF                   ACC=0.8139 F1=0.7600 AUC=0.9825 SE=0.7215 SP=0.9789
+  XGBoost              ACC=0.8456 F1=0.8452 AUC=0.9803 SE=0.8388 SP=0.9828
+  SVM                  ACC=0.7835 F1=0.7418 AUC=0.9811 SE=0.7112 SP=0.9760
+  LogisticRegression   ACC=0.8139 F1=0.8024 AUC=0.9789 SE=0.8032 SP=0.9794
+  MLP                  ACC=0.8297 F1=0.8247 AUC=0.9746 SE=0.8349 SP=0.9810
+  ANN                  ACC=0.8240 F1=0.7965 AUC=0.9777 SE=0.8021 SP=0.9804
+  Transformer          ACC=0.8081 F1=0.7658 AUC=0.9760 SE=0.7522 SP=0.9783
+  FoodDarkNet          ACC=0.8312 F1=0.8289 AUC=0.9703 SE=0.8138 SP=0.9811
+
+============================================================
+Task: Fermented_binary
+  n=3479, classes=['no', 'yes']
+  RF                   ACC=0.9353 F1=0.9232 AUC=0.9789 SE=0.9073 SP=0.9073
+  XGBoost              ACC=0.9497 F1=0.9422 AUC=0.9818 SE=0.9386 SP=0.9386
+  SVM                  ACC=0.9397 F1=0.9299 AUC=0.9698 SE=0.9220 SP=0.9220
+  LogisticRegression   ACC=0.9267 F1=0.9154 AUC=0.9637 SE=0.9101 SP=0.9101
+  MLP                  ACC=0.9310 F1=0.9206 AUC=0.9696 SE=0.9168 SP=0.9168
+  ANN                  ACC=0.9339 F1=0.9239 AUC=0.9705 SE=0.9201 SP=0.9201
+  Transformer          ACC=0.9239 F1=0.9131 AUC=0.9657 SE=0.9126 SP=0.9126
+  FoodDarkNet          ACC=0.9239 F1=0.9127 AUC=0.9657 SE=0.9103 SP=0.9103
+
+============================================================
+External: Italy_holdout
+  train=3281, test=150, classes=['animal', 'complex', 'plant']
+  RF                   ACC=0.9133 F1=0.8240 AUC=0.9644 SE=0.8036 SP=0.9442
+  XGBoost              ACC=0.9067 F1=0.8308 AUC=0.9658 SE=0.8294 SP=0.9482
+  SVM                  ACC=0.7533 F1=0.6134 AUC=0.9340 SE=0.6398 SP=0.8736
+  LogisticRegression   ACC=0.9133 F1=0.8333 AUC=0.9508 SE=0.8184 SP=0.9472
+  MLP                  ACC=0.8133 F1=0.7548 AUC=0.9446 SE=0.7769 SP=0.9093
+  ANN                  ACC=0.7933 F1=0.6875 AUC=0.9402 SE=0.7066 SP=0.8976
+  Transformer          ACC=0.7067 F1=0.6535 AUC=0.8680 SE=0.7170 SP=0.8653
+  FoodDarkNet          ACC=0.8467 F1=0.7678 AUC=0.9405 SE=0.7877 SP=0.9254
+
+============================================================
+External: China_holdout
+  train=2897, test=55, classes=['animal', 'plant']
+  RF                   ACC=0.9273 F1=0.8934 AUC=0.9908 SE=0.8727 SP=0.8727
+  XGBoost              ACC=0.9455 F1=0.9224 AUC=0.9927 SE=0.9112 SP=0.9112
+  SVM                  ACC=0.9273 F1=0.8864 AUC=0.9890 SE=0.8462 SP=0.8462
+  LogisticRegression   ACC=0.9818 F1=0.9741 AUC=0.9982 SE=0.9615 SP=0.9615
+  MLP                  ACC=0.9455 F1=0.9175 AUC=0.9982 SE=0.8846 SP=0.8846
+  ANN                  ACC=0.9455 F1=0.9175 AUC=1.0000 SE=0.8846 SP=0.8846
+  Transformer          ACC=0.9636 F1=0.9467 AUC=1.0000 SE=0.9231 SP=0.9231
+  FoodDarkNet          ACC=0.9636 F1=0.9467 AUC=0.9963 SE=0.9231 SP=0.9231
+
+============================================================
+External: NonUSA_holdout
+  train=2889, test=572, classes=['animal', 'complex', 'fungi', 'plant']
+  RF                   ACC=0.8671 F1=0.5506 AUC=0.9669 SE=0.5467 SP=0.9313
+  XGBoost              ACC=0.8916 F1=0.8326 AUC=0.9688 SE=0.8106 SP=0.9511
+  SVM                  ACC=0.8601 F1=0.6761 AUC=0.9597 SE=0.6206 SP=0.9184
+  LogisticRegression   ACC=0.8969 F1=0.7856 AUC=0.9735 SE=0.8128 SP=0.9531
+  MLP                  ACC=0.8636 F1=0.7340 AUC=0.9643 SE=0.7763 SP=0.9382
+  ANN                  ACC=0.8531 F1=0.7090 AUC=0.9458 SE=0.6916 SP=0.9258
+  Transformer          ACC=0.8636 F1=0.7760 AUC=0.9484 SE=0.7800 SP=0.9394
+  FoodDarkNet          ACC=0.8811 F1=0.7760 AUC=0.9656 SE=0.7768 SP=0.9531
+
+Writing Excel...
+
+Saved: /DATA/lxk/lxkzero/claude/food/new/code/02_modeling/model/results_all.xlsx
+Total result rows: 56
